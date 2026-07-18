@@ -19,15 +19,11 @@ This circuit utilizes four OP07 operational amplifiers to amplify audio signals 
 
 ## Documents and Schematics
 
-**Schematic PDF**  
-<object data="./Schematic.pdf" type="application/pdf" width="100%" height="500px">
-  <p>Unable to display PDF file. <a href="./Schematic.pdf">Download Schematic PDF instead.</a></p>
-</object>
+**Schematic**  
+![Schematic](./Schematic.png)
 
-**PCB Layout PDF**  
-<object data="./PCB.pdf" type="application/pdf" width="100%" height="500px">
-  <p>Unable to display PDF file. <a href="./PCB.pdf">Download PCB Layout PDF instead.</a></p>
-</object>
+**PCB Layout**  
+![PCB Layout](./PCB.png)
 
 ## Files and Directory Structure
 
